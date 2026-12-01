@@ -1,0 +1,4 @@
+id	preset	loss
+C_large40_vqc	final_dinolarge_vqc	coral
+C_large40_trig	final_dinolarge_trig	coral
+C_large40_focalrps_vqc	final_dinolargefocal_vqc	focal_rps

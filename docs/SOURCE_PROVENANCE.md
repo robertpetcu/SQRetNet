@@ -1,0 +1,56 @@
+# Source changes
+
+Source archive SHA-256: `cd7d56f70f7f0ac92be1b3a2105fa085b49dc2954de58fd64d37a31253582f0b`
+
+Retained original files:
+- `README.md`: portability edit
+- `cluster/experiments.tsv`: unchanged
+- `cluster/final_experiments.tsv`: unchanged
+- `cluster/large_experiments.tsv`: unchanged
+- `cluster/large_followup.tsv`: unchanged
+- `cluster/run_experiment.sh`: unchanged
+- `cluster/run_final.sh`: portability edit
+- `cluster/run_large.sh`: portability edit
+- `cluster/run_large_followup.sh`: portability edit
+- `cluster/synthetic_integration_test.py`: unchanged
+- `src/analyze_images.py`: unchanged
+- `src/compare_preprocessing.py`: unchanged
+- `src/compute_norm_stats.py`: unchanged
+- `src/dataset.py`: unchanged
+- `src/eda.py`: unchanged
+- `src/evaluate.py`: unchanged
+- `src/model_multiscale.py`: unchanged
+- `src/model_multiscale_gem.py`: unchanged
+- `src/model_multiscale_local.py`: unchanged
+- `src/preprocessing.py`: unchanged
+- `src/split.py`: unchanged
+- `src/stage2/__init__.py`: unchanged
+- `src/stage2/_torchvision_compat.py`: unchanged
+- `src/stage2/ablate_modern.py`: unchanged
+- `src/stage2/ablate_residual.py`: unchanged
+- `src/stage2/audit_final.py`: unchanged
+- `src/stage2/audit_fov.py`: unchanged
+- `src/stage2/audit_large.py`: unchanged
+- `src/stage2/audit_large_followup.py`: unchanged
+- `src/stage2/bootstrap_modern.py`: unchanged
+- `src/stage2/check_experimental.py`: unchanged
+- `src/stage2/check_final.py`: unchanged
+- `src/stage2/check_large.py`: unchanged
+- `src/stage2/check_large_followup.py`: unchanged
+- `src/stage2/check_night.py`: unchanged
+- `src/stage2/check_pipeline.py`: unchanged
+- `src/stage2/check_residual.py`: unchanged
+- `src/stage2/check_spatial.py`: unchanged
+- `src/stage2/compact_large.py`: unchanged
+- `src/stage2/dataset.py`: unchanged
+- `src/stage2/model_dino.py`: portability edit
+- `src/stage2/model_experimental.py`: unchanged
+- `src/stage2/model_hrnet.py`: unchanged
+- `src/stage2/model_spatial.py`: unchanged
+- `src/stage2/objectives.py`: unchanged
+- `src/stage2/split.py`: unchanged
+- `src/stage2/train.py`: unchanged
+- `src/stage2/visualize_augmentations.py`: unchanged
+- `src/train.py`: unchanged
+- `src/transforms.py`: unchanged
+- `src/visualize.py`: unchanged
